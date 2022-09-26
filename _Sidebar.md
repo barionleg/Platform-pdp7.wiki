@@ -21,7 +21,7 @@
   </summary>
 
     
-    
+    </include-fragment>
 </details>
 
         
@@ -44,7 +44,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Collecting-walktrough/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -67,7 +67,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Contact/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -90,7 +90,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/EDC-Emulator-List/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -113,7 +113,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/EDC-Platform-List/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -136,7 +136,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/EDC-Platform-List-Arcade/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -159,7 +159,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/EDC-Platform-List-Calculator/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -182,7 +182,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/EDC-Platform-List-Computer/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -205,7 +205,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/EDC-Platform-List-Console/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -228,7 +228,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/EDC-Platform-List-Handheld/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -251,7 +251,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/EDC-Platform-List-Misc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -274,7 +274,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/EDC-Statistics/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -297,7 +297,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-1964/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -320,7 +320,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-3dmoo/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -343,7 +343,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-3dnes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -366,7 +366,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-3doplay/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -389,7 +389,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-4do/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -412,7 +412,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-80five/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -435,7 +435,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-88va/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -458,7 +458,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ace/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -481,7 +481,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ace32/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -504,7 +504,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-activegs/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -527,7 +527,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-adamem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -550,7 +550,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-adripsx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -573,7 +573,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-adviem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -596,7 +596,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-aes4all/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -619,7 +619,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-agat/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -642,7 +642,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ages/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -665,7 +665,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-aipc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -688,7 +688,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-akiko/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -711,7 +711,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-alice32/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -734,7 +734,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-altirra/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -757,7 +757,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-anex86/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -780,7 +780,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-apfemuw/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -803,7 +803,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-apollo/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -826,7 +826,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-apple1/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -849,7 +849,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-applepc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -872,7 +872,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-appler/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -895,7 +895,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-applewin/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -918,7 +918,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-aprnes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -941,7 +941,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-aqemu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -964,7 +964,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-aranym/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -987,7 +987,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-arcem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1010,7 +1010,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-archie/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1033,7 +1033,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-arculator/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1056,7 +1056,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-arnimedes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1079,7 +1079,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-arnold/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1102,7 +1102,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ascd/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1125,7 +1125,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-aspectrum/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1148,7 +1148,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-atari800/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1171,7 +1171,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-atari800winplus/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1194,7 +1194,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-atariplusplus/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1217,7 +1217,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-atom/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1240,7 +1240,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-atomulator/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1263,7 +1263,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-aurex2/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1286,7 +1286,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-basiliskii/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1309,7 +1309,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-beebem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1332,7 +1332,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-bem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1355,7 +1355,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-bfmulator/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1378,7 +1378,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-bgb/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1401,7 +1401,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-bizhawk/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1424,7 +1424,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-blastem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1447,7 +1447,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-bliss/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1470,7 +1470,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-bloodswan/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1493,7 +1493,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-bluemsx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1516,7 +1516,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-boycottadv/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1539,7 +1539,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-bsnes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1562,7 +1562,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-bsnesclassic/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1585,7 +1585,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-bsnesplus/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1608,7 +1608,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-bsnessx2/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1631,7 +1631,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-bws/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1654,7 +1654,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-bzsnes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1677,7 +1677,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-c4pc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1700,7 +1700,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-calcem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1723,7 +1723,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-calice/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1746,7 +1746,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-callus/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1769,7 +1769,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-caprice32/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1792,7 +1792,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ccs64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1815,7 +1815,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-cdiemulator/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1838,7 +1838,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-cemu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1861,7 +1861,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-chankast/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1884,7 +1884,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-citra/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1907,7 +1907,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-classic99/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1930,7 +1930,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-cogwheel/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1953,7 +1953,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-colem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1976,7 +1976,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-coloremu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -1999,7 +1999,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-comeback64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2022,7 +2022,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-coolcv/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2045,7 +2045,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-copacabana/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2068,7 +2068,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-cpcalive/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2091,7 +2091,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-cpce/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2114,7 +2114,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-cpcem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2137,7 +2137,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-cpcemu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2160,7 +2160,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-cpe/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2183,7 +2183,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-cpmbox/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2206,7 +2206,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-cps3emulator/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2229,7 +2229,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-cpspemu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2252,7 +2252,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-creativision/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2275,7 +2275,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-cxbx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2298,7 +2298,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-cxbxreloaded/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2321,7 +2321,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-cygne/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2344,7 +2344,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-daedalus/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2367,7 +2367,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-daphne/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2390,7 +2390,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dapple/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2413,7 +2413,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dapple2-emuii/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2436,7 +2436,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dcalice/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2459,7 +2459,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dcexel/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2482,7 +2482,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dchector/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2505,7 +2505,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dcmicro/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2528,7 +2528,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dcmo5/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2551,7 +2551,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dcmoto/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2574,7 +2574,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dcvg5k/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2597,7 +2597,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dega/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2620,7 +2620,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-demul/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2643,7 +2643,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-desmume/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2666,7 +2666,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dgen/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2689,7 +2689,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dinoboy/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2712,7 +2712,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-directvms/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2735,7 +2735,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dmgboy/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2758,7 +2758,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dolphin/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2781,7 +2781,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dolwin/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2804,7 +2804,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dosbox/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2827,7 +2827,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dpspemu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2850,7 +2850,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dream64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2873,7 +2873,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dreamemu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2896,7 +2896,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dreamgba/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2919,7 +2919,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dreamgbatng/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2942,7 +2942,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dreamvmu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2965,7 +2965,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dsp/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -2988,7 +2988,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dsvz200/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3011,7 +3011,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dualis/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3034,7 +3034,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-dve/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3057,7 +3057,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-eightyone/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3080,7 +3080,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-electrem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3103,7 +3103,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-elf/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3126,7 +3126,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-elkulator/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3149,7 +3149,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-em7/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3172,7 +3172,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-emma02/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3195,7 +3195,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-emu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3218,7 +3218,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-emu2001/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3241,7 +3241,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-emu64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3264,7 +3264,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-emu7800/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3287,7 +3287,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-emukon/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3310,7 +3310,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-emulator3000/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3333,7 +3333,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-emuz2000/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3356,7 +3356,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-emuzwin/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3379,7 +3379,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-enter/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3402,7 +3402,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ep128emu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3425,7 +3425,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ep32/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3448,7 +3448,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-epsxe/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3471,7 +3471,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-euphoric/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3494,7 +3494,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ex68/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3517,7 +3517,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-exodus/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3540,7 +3540,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-fakenes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3563,7 +3563,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-fastz80/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3586,7 +3586,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-faux1/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3609,7 +3609,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-fbalpha/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3632,7 +3632,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-fbalphashuffle/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3655,7 +3655,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-fceux/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3678,7 +3678,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-firegb/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3701,7 +3701,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-fmsx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3724,7 +3724,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-fnc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3747,7 +3747,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-free64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3770,7 +3770,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-freedo/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3793,7 +3793,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-frodo/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3816,7 +3816,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-fsuae/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3839,7 +3839,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-funnymu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3862,7 +3862,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-fuse/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3885,7 +3885,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-futurepinball/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3908,7 +3908,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-galaxywin/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3931,7 +3931,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-gamecomemu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3954,7 +3954,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-gamelad/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -3977,7 +3977,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-gbeplus/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4000,7 +4000,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-gcemu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4023,7 +4023,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-gcube/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4046,7 +4046,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-gearsystem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4069,7 +4069,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-geepee32/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4092,7 +4092,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-gekko/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4115,7 +4115,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-gemulator/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4138,7 +4138,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-genesisplus/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4161,7 +4161,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-genieous/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4184,7 +4184,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-gens/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4207,7 +4207,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-gens32/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4230,7 +4230,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-gensgs/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4253,7 +4253,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-gensplus/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4276,7 +4276,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-gest/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4299,7 +4299,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-gm2001/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4322,7 +4322,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-gsport/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4345,7 +4345,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-handy/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4368,7 +4368,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-hatari/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4391,7 +4391,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-hdnes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4414,7 +4414,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-hhugboy/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4437,7 +4437,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-higan/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4460,7 +4460,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-hola/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4483,7 +4483,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-homelab/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4506,7 +4506,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-horizon/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4529,7 +4529,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-hoxs64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4552,7 +4552,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-hpsx64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4575,7 +4575,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ht1080z/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4598,7 +4598,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-hu6280/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4621,7 +4621,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-hugo/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4644,7 +4644,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-hyper64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4667,7 +4667,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ice64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4690,7 +4690,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ideas/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4713,7 +4713,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ines/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4736,7 +4736,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-infovectrex/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4759,7 +4759,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ip6/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4782,7 +4782,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ip6plus/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4805,7 +4805,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ishiirukadolphin/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4828,7 +4828,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-jackal/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4851,7 +4851,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-jagulator/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4874,7 +4874,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-javacpc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4897,7 +4897,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-jnes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4920,7 +4920,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-joyce/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4943,7 +4943,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-jpcsp/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4966,7 +4966,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-jpemu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -4989,7 +4989,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-jum52/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5012,7 +5012,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-jvz200/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5035,7 +5035,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-jynx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5058,7 +5058,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-jzintv/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5081,7 +5081,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-kat5200/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5104,7 +5104,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-kc85emu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5127,7 +5127,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-kcemu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5150,7 +5150,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-kegafusion/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5173,7 +5173,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-kegs/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5196,7 +5196,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-kegs32/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5219,7 +5219,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-kigb/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5242,7 +5242,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-kindred/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5265,7 +5265,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-klive/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5288,7 +5288,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-koleko/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5311,7 +5311,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-koyote/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5334,7 +5334,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-lisa/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5357,7 +5357,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-lisaem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5380,7 +5380,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-luagb/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5403,7 +5403,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-m2emulator/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5426,7 +5426,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-m88/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5449,7 +5449,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mahnes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5472,7 +5472,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-makaron/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5495,7 +5495,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-makaronex/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5518,7 +5518,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mame/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5541,7 +5541,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mameclassic/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5564,7 +5564,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mednafen/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5587,7 +5587,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-medusa/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5610,7 +5610,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mega8/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5633,7 +5633,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-meisei/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5656,7 +5656,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-meka/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5679,7 +5679,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-melonds/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5702,7 +5702,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mercury/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5725,7 +5725,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mesadx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5748,7 +5748,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mesen/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5771,7 +5771,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mess/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5794,7 +5794,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mfme/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5817,7 +5817,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mgba/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5840,7 +5840,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-micro64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5863,7 +5863,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-minimon/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5886,7 +5886,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-minivmac/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5909,7 +5909,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-minus4/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5932,7 +5932,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-modelb/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5955,7 +5955,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-modeler/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -5978,7 +5978,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mtxemu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6001,7 +6001,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mupen64k/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6024,7 +6024,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mupen64plus/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6047,7 +6047,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mupen64plusplus/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6070,7 +6070,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mynes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6093,7 +6093,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mz700win/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6116,7 +6116,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mz800emu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6139,7 +6139,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-mzxx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6162,7 +6162,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nanowasp/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6185,7 +6185,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ncdz/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6208,7 +6208,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nebula/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6231,7 +6231,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nekoprojectii/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6254,7 +6254,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nemu64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6277,7 +6277,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nemulator/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6300,7 +6300,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-neocdsdl/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6323,7 +6323,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-neochip8/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6346,7 +6346,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-neonds/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6369,7 +6369,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-neopocott/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6392,7 +6392,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-neopop/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6415,7 +6415,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nesemu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6438,7 +6438,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nesterj/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6461,7 +6461,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nesticle/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6484,7 +6484,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nestopia/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6507,7 +6507,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-neusnem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6530,7 +6530,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-neutrinosx2/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6553,7 +6553,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ngae/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6576,7 +6576,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nice64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6599,7 +6599,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nintendulator/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6622,7 +6622,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nlmsx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6645,7 +6645,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nnnesterj/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6668,7 +6668,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-no2k6/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6691,7 +6691,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-noc64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6714,7 +6714,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nocpc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6737,7 +6737,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nogba/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6760,7 +6760,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nogmb/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6783,7 +6783,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nomsx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6806,7 +6806,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nones/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6829,7 +6829,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nopsx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6852,7 +6852,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nosns/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6875,7 +6875,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nostalgia/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6898,7 +6898,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nozx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6921,7 +6921,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nucleus/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6944,7 +6944,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nulldc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6967,7 +6967,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-nulldcn/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -6990,7 +6990,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-o2em/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7013,7 +7013,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ootake/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7036,7 +7036,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-oricutron/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7059,7 +7059,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-osmose/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7082,7 +7082,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-oswan/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7105,7 +7105,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-oswanu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7128,7 +7128,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pale/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7151,7 +7151,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-parajve/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7174,7 +7174,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pasofami/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7197,7 +7197,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pc6001v/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7220,7 +7220,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pc6001vw/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7243,7 +7243,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pc6001vx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7266,7 +7266,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pc64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7289,7 +7289,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pc88win/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7312,7 +7312,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pcae/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7335,7 +7335,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pcejin/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7358,7 +7358,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pcemacplus/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7381,7 +7381,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pcsp/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7404,7 +7404,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pcsx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7427,7 +7427,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pcsx2/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7450,7 +7450,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pcsxr/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7473,7 +7473,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pcsxrr/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7496,7 +7496,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pearpc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7519,7 +7519,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-phoenix/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7542,7 +7542,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-picodrive/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7565,7 +7565,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pk201/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7588,7 +7588,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pkemu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7611,7 +7611,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-plus4emu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7634,7 +7634,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pmd85/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7657,7 +7657,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pokemini/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7680,7 +7680,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pom1/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7703,7 +7703,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-potator/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7726,7 +7726,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-potemkin/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7749,7 +7749,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ppsspp/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7772,7 +7772,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-project64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7795,7 +7795,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-project64k/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7818,7 +7818,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-project64k7e/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7841,7 +7841,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-projecttempest/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7864,7 +7864,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-prosystem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7887,7 +7887,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ps2emu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7910,7 +7910,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-psinex/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7933,7 +7933,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-pspe/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7956,7 +7956,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-psx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -7979,7 +7979,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-psxeven/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8002,7 +8002,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-psxjin/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8025,7 +8025,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-psyke/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8048,7 +8048,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-punes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8071,7 +8071,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ql2k/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8094,7 +8094,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-qlay2/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8117,7 +8117,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-qlayw/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8140,7 +8140,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-quasi88/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8163,7 +8163,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-race/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8186,7 +8186,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-radio86/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8209,7 +8209,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-rainbow/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8232,7 +8232,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-rascalboyadv/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8255,7 +8255,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-real80pro/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8278,7 +8278,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-realityboy/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8301,7 +8301,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-reddragon/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8324,7 +8324,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-redmsx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8347,7 +8347,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-redsquirrel/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8370,7 +8370,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-regen/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8393,7 +8393,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-retrocopy/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8416,7 +8416,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-roc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8439,7 +8439,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-rocknes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8462,7 +8462,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-rocknesx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8485,7 +8485,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-roland/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8508,7 +8508,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-rpcemu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8531,7 +8531,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-rpcs3/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8554,7 +8554,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-rxnes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8577,7 +8577,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-saint/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8600,7 +8600,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-satourne/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8623,7 +8623,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-saturnin/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8646,7 +8646,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-scummvm/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8669,7 +8669,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-sdltrs/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8692,7 +8692,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-sharp80/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8715,7 +8715,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-sharpchip8/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8738,7 +8738,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-sheepshaver/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8761,7 +8761,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-shortwaves/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8784,7 +8784,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-simcoupe/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8807,7 +8807,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-simh/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8830,7 +8830,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-sneese/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8853,7 +8853,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-snem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8876,7 +8876,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-snes9x/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8899,7 +8899,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-snes9xrr/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8922,7 +8922,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-snes9xsx2/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8945,7 +8945,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-snesgt/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8968,7 +8968,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-softvms/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -8991,7 +8991,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-sorcerer/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9014,7 +9014,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-speccy/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9037,7 +9037,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-spud/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9060,7 +9060,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-spudace/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9083,7 +9083,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ssf/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9106,7 +9106,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-steem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9129,7 +9129,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-steemsse/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9152,7 +9152,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-stella/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9175,7 +9175,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-stem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9198,7 +9198,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-sugarbox/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9221,7 +9221,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-supergcube/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9244,7 +9244,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-supermodel/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9267,7 +9267,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-swfopener/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9290,7 +9290,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-t2k/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9313,7 +9313,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-takeda/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9336,7 +9336,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-tgbdual/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9359,7 +9359,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ti994w/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9382,7 +9382,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-tilem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9405,7 +9405,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-tronds/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9428,7 +9428,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-trs80gp/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9451,7 +9451,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-tunix2001/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9474,7 +9474,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-turboengine/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9497,7 +9497,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-twombit/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9520,7 +9520,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ubee512/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9543,7 +9543,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ubernes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9566,7 +9566,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ultimo/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9589,7 +9589,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ultrahle/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9612,7 +9612,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-ultrahle2064/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9635,7 +9635,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-unrealspeccy/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9658,7 +9658,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-unz/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9681,7 +9681,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-uosnes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9704,7 +9704,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-uoyabause/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9727,7 +9727,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-vace/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9750,7 +9750,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-vace3d/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9773,7 +9773,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-vaquarius/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9796,7 +9796,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-vb64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9819,7 +9819,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-vbam/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9842,7 +9842,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-vbarr/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9865,7 +9865,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-vbjin/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9888,7 +9888,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-vbjin-ovr/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9911,7 +9911,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-vdmgr/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9934,7 +9934,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-vecx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9957,7 +9957,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-vecxgl/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -9980,7 +9980,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-vgb/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10003,7 +10003,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-vgba/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10026,7 +10026,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-vic20emu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10049,7 +10049,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-vinter/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10072,7 +10072,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-virtpanajr/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10095,7 +10095,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-virtu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10118,7 +10118,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-virtual98/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10141,7 +10141,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-virtualapf/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10164,7 +10164,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-virtualjaguar/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10187,7 +10187,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-virtualmc10/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10210,7 +10210,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-virtualnectrek/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10233,7 +10233,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-virtualt/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10256,7 +10256,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-virtuanes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10279,7 +10279,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-virtuanesplus/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10302,7 +10302,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-visualboy/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10325,7 +10325,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-visualboyadvance/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10348,7 +10348,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-visualboyadvancerr/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10371,7 +10371,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-visualpinball/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10394,7 +10394,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-vivanonno/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10417,7 +10417,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-vss/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10440,7 +10440,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-vzem/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10463,7 +10463,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-w88/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10486,7 +10486,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-wataroo/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10509,7 +10509,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-whinecube/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10532,7 +10532,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-win64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10555,7 +10555,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-win994a/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10578,7 +10578,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-winape/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10601,7 +10601,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-winarcadia/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10624,7 +10624,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-winboycott/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10647,7 +10647,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-wincpc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10670,7 +10670,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-winfellow/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10693,7 +10693,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-winkawaks/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10716,7 +10716,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-wintvc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10739,7 +10739,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-winuae/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10762,7 +10762,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-winvice/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10785,7 +10785,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-winvz/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10808,7 +10808,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-winvz300/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10831,7 +10831,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-winx1/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10854,7 +10854,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-wscamp/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10877,7 +10877,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-x88000/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10900,7 +10900,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-xe/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10923,7 +10923,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-xebra/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10946,7 +10946,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-xenia/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10969,7 +10969,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-xeon/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -10992,7 +10992,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-xgs32/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11015,7 +11015,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-xm6/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11038,7 +11038,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-xm7/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11061,7 +11061,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-xm7dash/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11084,7 +11084,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-xm8/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11107,7 +11107,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-xmillenium/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11130,7 +11130,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-xpeccy/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11153,7 +11153,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-xqemu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11176,7 +11176,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-xroar/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11199,7 +11199,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-xsnes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11222,7 +11222,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-yabause/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11245,7 +11245,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-yabaused/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11268,7 +11268,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-yage/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11291,7 +11291,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-yanese/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11314,7 +11314,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-yape/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11337,7 +11337,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-yapesdl/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11360,7 +11360,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-yoshines/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11383,7 +11383,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-z26/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11406,7 +11406,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-z80stealth/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11429,7 +11429,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-zboy/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11452,7 +11452,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-zero/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11475,7 +11475,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-zesarux/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11498,7 +11498,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-zinc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11521,7 +11521,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-zsnes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11544,7 +11544,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Emulator-zxspin/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11567,7 +11567,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Extract-7z-files/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11590,7 +11590,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Help-collecting/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11613,7 +11613,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-32x/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11636,7 +11636,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-3do/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11659,7 +11659,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-3ds/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11682,7 +11682,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-a2600/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11705,7 +11705,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-a5200/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11728,7 +11728,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-a7800/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11751,7 +11751,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-a8bit/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11774,7 +11774,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-ac/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11797,7 +11797,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-acan/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11820,7 +11820,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-adam/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11843,7 +11843,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-advision/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11866,7 +11866,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-alice/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11889,7 +11889,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-amiga/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11912,7 +11912,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-amigacd32/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11935,7 +11935,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-apple1/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11958,7 +11958,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-apple2/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -11981,7 +11981,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-apple2gs/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12004,7 +12004,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-apple3/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12027,7 +12027,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-aqua/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12050,7 +12050,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-arc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12073,7 +12073,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-archi/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12096,7 +12096,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-atom/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12119,7 +12119,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-atomisw/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12142,7 +12142,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-bbc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12165,7 +12165,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-bw2/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12188,7 +12188,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-c128/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12211,7 +12211,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-c16plus4/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12234,7 +12234,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-c64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12257,7 +12257,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-cdi/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12280,7 +12280,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-cdtv/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12303,7 +12303,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-cg/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12326,7 +12326,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-chaf/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12349,7 +12349,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-chip8/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12372,7 +12372,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-clynx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12395,7 +12395,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-col/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12418,7 +12418,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-comx35/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12441,7 +12441,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-cpc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12464,7 +12464,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-cps1/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12487,7 +12487,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-cps2/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12510,7 +12510,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-cps3/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12533,7 +12533,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-cv/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12556,7 +12556,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-cybiko/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12579,7 +12579,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-dc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12602,7 +12602,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-dcvmu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12625,7 +12625,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-dosbox/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12648,7 +12648,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-dragon/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12671,7 +12671,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-einst/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12694,7 +12694,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-enterprise/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12717,7 +12717,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-etron/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12740,7 +12740,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-exl100/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12763,7 +12763,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-falcon/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12786,7 +12786,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-fds/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12809,7 +12809,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-flash/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12832,7 +12832,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-fm7/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12855,7 +12855,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-fmtowns/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12878,7 +12878,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-fp/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12901,7 +12901,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-fruit/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12924,7 +12924,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-galplus/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12947,7 +12947,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-gamecom/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12970,7 +12970,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-gb/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -12993,7 +12993,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-gba/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13016,7 +13016,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-gbc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13039,7 +13039,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-gc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13062,7 +13062,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-gen/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13085,7 +13085,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-gg/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13108,7 +13108,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-gm/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13131,7 +13131,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-gp32/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13154,7 +13154,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-gx4000/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13177,7 +13177,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-hcs/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13200,7 +13200,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-homelab4/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13223,7 +13223,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-ht1080z/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13246,7 +13246,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-im/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13269,7 +13269,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-int/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13292,7 +13292,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-jag/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13315,7 +13315,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-jagcd/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13338,7 +13338,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-jr200/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13361,7 +13361,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-jupace/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13384,7 +13384,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-kc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13407,7 +13407,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-l100/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13430,7 +13430,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-l200/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13453,7 +13453,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-l350/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13476,7 +13476,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-ld/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13499,7 +13499,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-lisa/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13522,7 +13522,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-loopy/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13545,7 +13545,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-lviv/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13568,7 +13568,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-lynx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13591,7 +13591,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-mame/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13614,7 +13614,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-mb/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13637,7 +13637,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-mdcb/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13660,7 +13660,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-mo5/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13683,7 +13683,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-model1/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13706,7 +13706,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-model2/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13729,7 +13729,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-model3/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13752,7 +13752,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-msx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13775,7 +13775,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-msx2/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13798,7 +13798,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-msxtr/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13821,7 +13821,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-mtosh/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13844,7 +13844,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-mtx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13867,7 +13867,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-mz1500/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13890,7 +13890,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-mz2000/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13913,7 +13913,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-mz2500/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13936,7 +13936,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-n64/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13959,7 +13959,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-naomi/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -13982,7 +13982,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-nds/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14005,7 +14005,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-nes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14028,7 +14028,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-ng/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14051,7 +14051,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-ngcd/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14074,7 +14074,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-ngp/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14097,7 +14097,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-ngpc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14120,7 +14120,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-onhandpc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14143,7 +14143,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-oric/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14166,7 +14166,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-pc6001/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14189,7 +14189,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-pc8801/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14212,7 +14212,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-pc9801/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14235,7 +14235,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-pce/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14258,7 +14258,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-pce2/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14281,7 +14281,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-pcecd/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14304,7 +14304,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-pcfx/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14327,7 +14327,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-pcw/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14350,7 +14350,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-pdp1/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14403,7 +14403,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-pet/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14426,7 +14426,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-pgm/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14449,7 +14449,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-pico/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14472,7 +14472,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-pipbug/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14495,7 +14495,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-pmd85/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14518,7 +14518,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-pmini/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14541,7 +14541,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-primo/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14564,7 +14564,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-ps1/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14587,7 +14587,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-ps2/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14610,7 +14610,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-ps3/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14633,7 +14633,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-psp/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14656,7 +14656,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-pstation/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14679,7 +14679,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-pv1000/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14702,7 +14702,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-pv2000/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14725,7 +14725,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-ql/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14748,7 +14748,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-r86rk/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14771,7 +14771,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-s11/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14794,7 +14794,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-s16/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14817,7 +14817,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-s18/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14840,7 +14840,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-s22/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14863,7 +14863,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-samc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14886,7 +14886,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-sat/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14909,7 +14909,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-sc3000/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14932,7 +14932,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-scv/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14955,7 +14955,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-sg1000/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -14978,7 +14978,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-smcd/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15001,7 +15001,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-sms/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15024,7 +15024,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-snes/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15047,7 +15047,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-sorcerer/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15070,7 +15070,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-sordm5/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15093,7 +15093,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-st/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15116,7 +15116,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-studio2/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15139,7 +15139,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-stv/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15162,7 +15162,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-sv318/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15185,7 +15185,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-svm/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15208,7 +15208,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-svn/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15231,7 +15231,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-ti82/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15254,7 +15254,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-ti83/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15277,7 +15277,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-ti85/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15300,7 +15300,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-ti86/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15323,7 +15323,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-ti99/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15346,7 +15346,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-trs80/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15369,7 +15369,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-tutor/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15392,7 +15392,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-tvc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15415,7 +15415,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-tvgames/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15438,7 +15438,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-vb/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15461,7 +15461,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-vc4000/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15484,7 +15484,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-vec/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15507,7 +15507,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-vg5000/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15530,7 +15530,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-vg7000/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15553,7 +15553,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-vg7400/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15576,7 +15576,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-vic20/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15599,7 +15599,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-vii/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15622,7 +15622,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-vip/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15645,7 +15645,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-vp/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15668,7 +15668,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-wii/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15691,7 +15691,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-wiiu/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15714,7 +15714,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-ws/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15737,7 +15737,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-wsc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15760,7 +15760,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-x1/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15783,7 +15783,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-x68000/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15806,7 +15806,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-xbox/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15829,7 +15829,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-xbox360/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15852,7 +15852,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-zinc/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15875,7 +15875,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-zx81/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15898,7 +15898,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Platform-zxs/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15921,7 +15921,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Request-Data-Export/_toc">
-    
+    </include-fragment>
 </details>
 
         
@@ -15944,7 +15944,7 @@
   </summary>
 
     <include-fragment class="js-wiki-sidebar-toc-fragment" loading="lazy" src="https://github.com/PhoenixInteractiveNL/emuDownloadCenter/wiki/Request-Frontend-API/_toc">
-    
+    </include-fragment>
 </details>
 
         
